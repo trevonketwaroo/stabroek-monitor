@@ -1,10 +1,10 @@
 {
   "source": "FRED series DCOILBRENTEU (Brent Europe, daily), aggregated to monthly averages",
   "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "latest": {
-    "date": "2026-12-01",
-    "usd": 98.28
+    "date": "2026-12-08",
+    "usd": 101.36
   },
   "monthly": [
     {
@@ -345,7 +345,7 @@
     },
     {
       "month": "2026-12",
-      "avg_usd": 98.28
+      "avg_usd": 98.84
     }
   ]
 }
